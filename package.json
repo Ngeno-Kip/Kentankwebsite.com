@@ -1,0 +1,11 @@
+{
+  "name": "kentank-sales-static",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static site runner for KENTANK",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js"
+  }
+}

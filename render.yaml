@@ -1,0 +1,6 @@
+﻿services:
+  - type: web
+    name: kentank-sales-static
+    runtime: static
+    buildCommand: "echo No build needed"
+    staticPublishPath: ./www.kentaksales.com
