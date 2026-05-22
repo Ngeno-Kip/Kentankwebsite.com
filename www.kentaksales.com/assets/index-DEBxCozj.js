@@ -16623,7 +16623,9 @@ function OM(e, i, a) {
         }))
     })
 }
-const LM = "/assets/styles-D2POZI0D.css",
+const githubPagesBasepath = typeof window < "u" && window.location.pathname.includes("/Kentankwebsite.com") ? "/Kentankwebsite.com" : "",
+    githubPagesAssetBase = githubPagesBasepath ? `${githubPagesBasepath}/assets` : "assets",
+    LM = `${githubPagesAssetBase}/styles-D2POZI0D.css`,
     th = k.createContext({});
 
 function eh(e) {
@@ -22746,7 +22748,7 @@ const XO = [
         }]
     ],
     FO = xs("x", XO),
-    qd = "/assets/logo-kentank-Bi2efOmy.png",
+    qd = `${githubPagesAssetBase}/logo-kentank-Bi2efOmy.png`,
     H1 = "254785152927",
     QO = "0785152927";
 
@@ -23542,7 +23544,7 @@ async function kL() {
     return i = [], window.__TSS_START_OPTIONS__ = {
         serializationAdapters: i
     }, i.push(__), e.options.serializationAdapters && i.push(...e.options.serializationAdapters), e.update({
-        basepath: "",
+        basepath: githubPagesBasepath,
         serializationAdapters: i
     }), e.stores.matchesId.get().length || await C_(e), e
 }
